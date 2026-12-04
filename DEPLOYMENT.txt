@@ -1,0 +1,19 @@
+SHASHANK & EKTA — GROOM-SIDE WEDDING INVITATION
+
+This is a separate invitation. Do not overwrite the bride-side repository.
+Suggested new GitHub repository: shashank-ekta-groom-invitation
+
+Extract this ZIP into a new folder. Create an empty GitHub repository.
+In a terminal inside the extracted folder, run:
+git init
+git add .
+git commit -m "Create groom-side wedding invitation"
+git branch -M main
+git remote add origin https://github.com/YOUR-GITHUB-USERNAME/shashank-ekta-groom-invitation.git
+git push -u origin main
+
+Import that repository as a NEW Vercel project.
+Framework preset: Other. No build command. Serve the repository root.
+
+RSVP destination remains ashwinvijayan10@gmail.com, as requested.
+Email delivery has not been tested with a real guest submission.
